@@ -1,0 +1,1 @@
+For English speakers: as I'm still learning English, I'm going to write here the documentation in Spanish. When completed, I will hire a friend of mine to translate it to English. Please, be patient :-)
