@@ -60,7 +60,7 @@ River.closeSession(River.LOTUS_DOMINO);
 And we finish the Notes thread (once again, an IBM Notes requirement)
 
 ```java
-		NotesThread.stermThread();
+NotesThread.stermThread();
 ```
 
 If you want to run this demo, you will need to do this:
